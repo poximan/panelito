@@ -6,16 +6,16 @@ data class ProxmoxVm(
     val status: String,
     val statusDisplay: String,
     val cpus: Int,
-    val cpuPct: Double,
-    val memUsedGb: Double,
-    val memTotalGb: Double,
+    val cpuPct: Double?,
+    val memUsedGb: Double?,
+    val memTotalGb: Double?,
     val memPct: Double?,
     val diskUsedGb: Double,
-    val diskTotalGb: Double,
+    val diskTotalGb: Double?,
     val diskPct: Double?,
-    val diskReadBytes: Double,
-    val diskWriteBytes: Double,
+    val diskReadBytes: Double?,
+    val diskWriteBytes: Double?,
     val diskReadRateBps: Double,
     val diskWriteRateBps: Double,
-    val uptime: String
+    val uptime: String?
 )

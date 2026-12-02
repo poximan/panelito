@@ -10,6 +10,10 @@ No es fuente de verdad de ningun dominio operativo. Puede conservar datos locale
 
 ## Integracion MQTT
 
+Lechuza Server es dueño del contrato `lechu/v1`. Sus servicios productores
+publican las proyecciones y el router MQTT de Lechu define las operaciones RPC.
+Panelito es consumidor de ese contrato.
+
 La app se conecta al broker configurado y consume los contratos versionados de `lechuza-server`.
 El acceso se aprovisiona en cada dispositivo y se guarda cifrado; no se incorpora a la compilación ni a Git.
 
